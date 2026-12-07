@@ -1,4 +1,10 @@
 package model;
 
-public class HashTableNode {
+import java.util.ArrayList;
+
+public class HashTableNode<T> {
+    private ArrayList<T> Values;
+    private int index;
+
+
 }
